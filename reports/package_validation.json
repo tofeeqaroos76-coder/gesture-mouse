@@ -1,0 +1,15 @@
+{
+  "tests": 159,
+  "passed": true,
+  "camera_opened": false,
+  "native_input_sent": false,
+  "private_recordings_included": false,
+  "deployed_weights": 6,
+  "weights_match_working_version": true,
+  "recognition_core_byte_identical": true,
+  "environment": "Existing Windows Python 3.13 working environment",
+  "fresh_pip_install_verified": false,
+  "live_release_camera_test": false,
+  "official_asset_present_and_verified": true,
+  "note": "A standalone test subset, not all private development replays; UI test logs are excluded from publication."
+}

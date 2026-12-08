@@ -1,0 +1,79 @@
+{
+  "seed": 42,
+  "development_only": true,
+  "no_smoke": true,
+  "label_review": "Full-resolution corrected 672/1046 to contact; 1035/1290/1410/1518 to open; 1057 and1506 excluded as unclear/transition. Rejected models-01 retained.",
+  "source_sha256": "f2ab5b02f4eda506d2f5d9b58a3c0778031100fd8e0d45acc7e7b655935487ad",
+  "public_sha256": "eed81b7e2864842d44027e191cabc97c5ae29abc8ad7e92c686749cb2a428bf1",
+  "protocol": "Zoom fit only reviewed stills in blocks2/3; blocks4/5 entire replay held out from fitting, same session development. V fit stills cycles1/3/5, cycles2/4/6 not fitted. Earlier 182605 not fitted. Old deployed models unchanged.",
+  "models": {
+    "v": {
+      "n": 5668,
+      "positives": 1009,
+      "parameters": 10929,
+      "epochs": 300,
+      "history": [
+        [
+          1,
+          0.6984948515892029
+        ],
+        [
+          51,
+          0.05355583131313324
+        ],
+        [
+          101,
+          0.01976519078016281
+        ],
+        [
+          151,
+          0.011527568101882935
+        ],
+        [
+          201,
+          0.007774684578180313
+        ],
+        [
+          251,
+          0.005138604901731014
+        ]
+      ],
+      "seconds": 0.9240150999976322,
+      "sha256": "c7c3dc93ac7a0d1e045233eaf79135abd825e5bbacdf2906d0caa30436ebaab0"
+    },
+    "zoom": {
+      "n": 156,
+      "positives": 84,
+      "parameters": 2881,
+      "epochs": 300,
+      "history": [
+        [
+          1,
+          0.6877868175506592
+        ],
+        [
+          51,
+          0.021981630474328995
+        ],
+        [
+          101,
+          0.0042213620617985725
+        ],
+        [
+          151,
+          0.0019325490575283766
+        ],
+        [
+          201,
+          0.0011261055478826165
+        ],
+        [
+          251,
+          0.0007418050663545728
+        ]
+      ],
+      "seconds": 0.23314880003454164,
+      "sha256": "f06c0e95dabb2a447cc82dfdc06182473fd1813ac6de2bf3881628ec2929b87e"
+    }
+  }
+}

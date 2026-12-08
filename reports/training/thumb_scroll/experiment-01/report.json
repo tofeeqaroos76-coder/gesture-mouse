@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "epochs": 80,
+  "best_epoch": 22,
+  "validation": {
+    "0.5": {
+      "tp": 1985,
+      "fp": 122,
+      "fn": 15,
+      "precision": 0.9420977693402942,
+      "recall": 0.9925,
+      "non_thumb_local_fp": 0
+    },
+    "0.8": {
+      "tp": 1980,
+      "fp": 65,
+      "fn": 20,
+      "precision": 0.9682151589242054,
+      "recall": 0.99,
+      "non_thumb_local_fp": 0
+    },
+    "0.9": {
+      "tp": 1971,
+      "fp": 46,
+      "fn": 29,
+      "precision": 0.9771938522558254,
+      "recall": 0.9855,
+      "non_thumb_local_fp": 0
+    },
+    "0.95": {
+      "tp": 1966,
+      "fp": 37,
+      "fn": 34,
+      "precision": 0.9815277084373439,
+      "recall": 0.983,
+      "non_thumb_local_fp": 0
+    },
+    "0.98": {
+      "tp": 1945,
+      "fp": 24,
+      "fn": 55,
+      "precision": 0.9878110716099543,
+      "recall": 0.9725,
+      "non_thumb_local_fp": 0
+    }
+  },
+  "parameters": 15617,
+  "seconds": 10.491261599992868,
+  "data_sha256": "eed81b7e2864842d44027e191cabc97c5ae29abc8ad7e92c686749cb2a428bf1",
+  "model_sha256": "02f7806eaf3546a014d3128629cc17f252aca46c6dca1cc7b7d4638745ada636",
+  "code_sha256": "b9d5b93d6da969b2f0e7beeefe07768a8bf0b0b140da57a349f4c959803e8095",
+  "features_sha256": "ddef329acba633b1b708e9d5538571a685aaeb33f75dc080d52ecb5568f53e70",
+  "source": "https://github.com/hukenovs/hagrid",
+  "subject_disjoint": true,
+  "public_test_scored": false,
+  "independent_personal_test": false,
+  "aspect_note": "Dimensions absent: sampled aspect among .5625,.75,1,4/3,16/9; live uses measured dimensions.",
+  "reused_negative_labels": "Existing reviewed contact/open frames are non-thumb; public grip is NOT a pinch positive.",
+  "smoke": false
+}

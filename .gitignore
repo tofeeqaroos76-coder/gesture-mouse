@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+*.part
+.env
+.env.*
+diagnostics*/
+private_data/
+public_data/
+runtime_support/assets/
+v29_validation/native-control-ui-tests/
+validation/
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+*.zip
+*.tar.gz
+# Explicitly curated docs can be added later, after privacy review.

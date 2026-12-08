@@ -1,0 +1,5 @@
+# Versions observed in the working Windows Python 3.13 environment.
+mediapipe==1.2.3
+numpy==2.5.5
+opencv-python==5.1.0.95
+Pillow==13.0.0

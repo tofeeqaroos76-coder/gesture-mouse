@@ -1,0 +1,114 @@
+{
+  "public-linear": {
+    "best_epoch": 300,
+    "validation_loss": 0.5015318393707275,
+    "train_counts": {
+      "public:0": 182,
+      "public:1": 57
+    },
+    "scores": {
+      "public": {
+        "n": 44,
+        "tp": 15,
+        "fp": 5,
+        "fn": 0,
+        "tn": 24,
+        "f1": 0.8571428571428571
+      },
+      "personal": {
+        "n": 51,
+        "tp": 3,
+        "fp": 48,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.1111111111111111
+      }
+    },
+    "weights_sha256": "e5a6a6cade5ed3cc2572c2a850be82568bd1d5f5d0011ffa2564d7df3e7bdd13"
+  },
+  "public-mlp": {
+    "best_epoch": 126,
+    "validation_loss": 0.29449135065078735,
+    "train_counts": {
+      "public:0": 182,
+      "public:1": 57
+    },
+    "scores": {
+      "public": {
+        "n": 44,
+        "tp": 9,
+        "fp": 3,
+        "fn": 6,
+        "tn": 26,
+        "f1": 0.6666666666666666
+      },
+      "personal": {
+        "n": 51,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 48,
+        "f1": 1.0
+      }
+    },
+    "weights_sha256": "c80dece9854819c80e4d27e28b0a2adf6c96380516d744afbdacdc86b8658a78"
+  },
+  "combined-linear": {
+    "best_epoch": 300,
+    "validation_loss": 0.22688870131969452,
+    "train_counts": {
+      "public:0": 182,
+      "public:1": 57,
+      "personal:0": 38,
+      "personal:1": 35
+    },
+    "scores": {
+      "public": {
+        "n": 44,
+        "tp": 15,
+        "fp": 4,
+        "fn": 0,
+        "tn": 25,
+        "f1": 0.8823529411764706
+      },
+      "personal": {
+        "n": 51,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 48,
+        "f1": 1.0
+      }
+    },
+    "weights_sha256": "633e0510c1666f22500faeb9f6c9379412800992fd1980ada2ddcd30c2fdb25f"
+  },
+  "combined-mlp": {
+    "best_epoch": 65,
+    "validation_loss": 0.17613016068935394,
+    "train_counts": {
+      "public:0": 182,
+      "public:1": 57,
+      "personal:0": 38,
+      "personal:1": 35
+    },
+    "scores": {
+      "public": {
+        "n": 44,
+        "tp": 15,
+        "fp": 3,
+        "fn": 0,
+        "tn": 26,
+        "f1": 0.9090909090909091
+      },
+      "personal": {
+        "n": 51,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 48,
+        "f1": 1.0
+      }
+    },
+    "weights_sha256": "0e9dd5429acd389f320bc65e3ceafeba3409f8c27a44a16dc27504465db41d15"
+  }
+}

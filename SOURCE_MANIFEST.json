@@ -1,0 +1,273 @@
+{
+  "description": "SHA256 of local source files before packaging relocation; no private data exported.",
+  "files": [
+    {
+      "path": "app.py",
+      "source_sha256": "9788bc96a3cf1fd0ca096c58bcad0146b16adde9809b953504da5b0663e2db08"
+    },
+    {
+      "path": "core.py",
+      "source_sha256": "1fdad8d264dbd50fcc0b3129dc12c71f26603cad7ffe8791440fbfe3545b4404"
+    },
+    {
+      "path": "geometry.py",
+      "source_sha256": "3bf24bfcf8f4b41952e027412f7ed21bf1912907459a430673c5498bfba9c799"
+    },
+    {
+      "path": "config.json",
+      "source_sha256": "cf2e70f6208411f4958d5b28e65819eeca5aec8b85ffe1a0d8af43a205c67548"
+    },
+    {
+      "path": "capture_protocol.py",
+      "source_sha256": "84f109c7cdc8d2e9b07905044a412adc53fbc22c9b87325404e13f6721e6f298"
+    },
+    {
+      "path": "contact_candidate.py",
+      "source_sha256": "75c119f3fd15ef370fd92db5482fb5cd5db7c37eaf5f0f83c8eb3ce471110f87"
+    },
+    {
+      "path": "compact_ui.py",
+      "source_sha256": "1ea44e2e1df6c92060221252012a7fb8767a413ff950b781c71a436ec62d1112"
+    },
+    {
+      "path": "double_diagnostics.py",
+      "source_sha256": "eed6857f9dc768d7108094c614d366f1014c33a13eb1e3d78a92c0b4c80ca194"
+    },
+    {
+      "path": "evidence_capture.py",
+      "source_sha256": "69ebdf2e6408ecd68d8642bf908d8886bb0a5f77dcd3a9c3458673f2dfa0c8b7"
+    },
+    {
+      "path": "extra_capture.py",
+      "source_sha256": "d74d0ec563e3f7b193f593ffb3b0c8c2d4e29a1ccf52b50ad8839097da88568f"
+    },
+    {
+      "path": "frame_delivery.py",
+      "source_sha256": "f7905a610a96f9994231d5a0a263f2df391c51bd64c983f09e7f8454df9534ce"
+    },
+    {
+      "path": "full_gestures.py",
+      "source_sha256": "dcb485eb9f77acdc9301afd98690b58fa324272ab427106804fd8ef982347cbd"
+    },
+    {
+      "path": "full_surface.py",
+      "source_sha256": "2fddea7f232bb313b3e233a50b529ca5c9268161e8a9e27a1f0017ec73a38c98"
+    },
+    {
+      "path": "input_session.py",
+      "source_sha256": "3602c7fdfaf5626575f12f480342a7be31be9227be3927094d88fcec36698a28"
+    },
+    {
+      "path": "learned_contact.py",
+      "source_sha256": "7732a01bfad429a77c850de6b226da9ffd2f5963fabb3ce4291450111b235a7c"
+    },
+    {
+      "path": "native_control.py",
+      "source_sha256": "9bd6187352800dac384848bd039380b4d981d0ea40289cf96b3fd414092f5ce9"
+    },
+    {
+      "path": "pinch_network.py",
+      "source_sha256": "e042ca1c5d99237b9838106143bed47b6b4d10cdbcb6ccb2d92483e35402fd7c"
+    },
+    {
+      "path": "pinch_zoom.py",
+      "source_sha256": "bc6c78326890ade109a49f716412fe76556e4eec143483a15ade061c4179bf43"
+    },
+    {
+      "path": "pointer_gain.py",
+      "source_sha256": "b384a9f74c829a92d96d525cd8552ed4f496808278a801a9e7bee91896226cd5"
+    },
+    {
+      "path": "recording.py",
+      "source_sha256": "03913ff21376fcb051a576e80c63198196b635f759a75123f8b9e8a3addbc058"
+    },
+    {
+      "path": "scroll_feedback.py",
+      "source_sha256": "2e937456dff2ebd9e456f509e7e2788a82ddca58e058a16e6270de8a11909e9b"
+    },
+    {
+      "path": "short_pinch.py",
+      "source_sha256": "0a97a31ead0bae3ba4b96d89ca330fb228c758dedfff03a17287be451b10acba"
+    },
+    {
+      "path": "single_diagnostics.py",
+      "source_sha256": "a01ee9044bb2b794a0ad565396f957273f56fe34b31f5a2ff1fcb0c523255bf0"
+    },
+    {
+      "path": "surface.py",
+      "source_sha256": "6a42184df1216d6d8bec08257c32c9e5fca94b541710f56117c76cfc266f0ddb"
+    },
+    {
+      "path": "v29_engine.py",
+      "source_sha256": "99bc7656678033751b0d0730cf59f999acd72593d05ddd6e4488565e9f44eb6c"
+    },
+    {
+      "path": "learned_click/features.py",
+      "source_sha256": "98a218c6b42d8e27943bf49973d3c64c35bd8e419cd6189701bc42e83cc53cda"
+    },
+    {
+      "path": "thumb_scroll/features.py",
+      "source_sha256": "ddef329acba633b1b708e9d5538571a685aaeb33f75dc080d52ecb5568f53e70"
+    },
+    {
+      "path": "thumb_scroll/detector.py",
+      "source_sha256": "7e80b9aaa5f8500fac8ea02320a4ccbe1240318a988323802026f93d9b0c5d00"
+    },
+    {
+      "path": "test_core.py",
+      "source_sha256": "87d8c8faca294527ab478994e489ff27a8d9afd886e79046192781fac2389880"
+    },
+    {
+      "path": "test_compact_ui.py",
+      "source_sha256": "b4074126f16d7e80dacee4d58524d46dd734c6f1f8e13e3e58966340849fc1c9"
+    },
+    {
+      "path": "test_control_app.py",
+      "source_sha256": "65bde98ccd54eb2af4fa593c0cf65352cfaff6f8568993b492a4e0e0940854cb"
+    },
+    {
+      "path": "test_native_control.py",
+      "source_sha256": "aa2237bf7a3eeaeda0c338e70c92464ec54335d4155331b1b271cfd8cdb3e371"
+    },
+    {
+      "path": "test_pointer_gain.py",
+      "source_sha256": "f49f2426e3c0857f271e2106bc4fbe15e59b548ad30b29b4c4972c2c8a9b6232"
+    },
+    {
+      "path": "test_unbounded_pointer.py",
+      "source_sha256": "afb2c9c950cb950ba4c908e100506ce3a9e91f01d4cdfea6eb4d53fd881ef7f2"
+    },
+    {
+      "path": "test_pinch_zoom.py",
+      "source_sha256": "a864b5b1b0cebf52ffd69e603c25629182720733932705623ef8d849b9248973"
+    },
+    {
+      "path": "test_v29.py",
+      "source_sha256": "eabae7d7f432787888a72a887808a9df409f2ee9ecef578270a7bf66ef84ede3"
+    },
+    {
+      "path": "test_frame_delivery.py",
+      "source_sha256": "db31e03cc3078a718b494f4126b63d50e08d1ac7f9bf2676a2ed0326b7d4937c"
+    },
+    {
+      "path": "test_input_session.py",
+      "source_sha256": "b08638e056e463e1501d4ae3d5ae432e840a80979b50eda94f82dda7bbd5d7c9"
+    },
+    {
+      "path": "test_short_pinch.py",
+      "source_sha256": "e8de385b6a79d63a7e66201d960dd10ed08191fca0bd8f64d2822fc8aef362ea"
+    },
+    {
+      "path": "test_state_guard.py",
+      "source_sha256": "72d81595b6c28fe06c0161d810ea21ec284a44bf8c2777e3e15bd796892a9075"
+    },
+    {
+      "path": "test_surface.py",
+      "source_sha256": "cbde782efc78f620c8dffccc73844b1a77fa6f985a365998b02a33acf03a9a9b"
+    },
+    {
+      "path": "test_capture.py",
+      "source_sha256": "1ec32ec97b9735c5478a6ac52fec67bfb97393a8bf907efc8c23c89ced18811f"
+    },
+    {
+      "path": "test_double_pairing.py",
+      "source_sha256": "7ee53fcec44472d5d723a6b3e560d0792952fe48c47ef944de3a00fa680f94bf"
+    },
+    {
+      "path": "test_scroll_integration.py",
+      "source_sha256": "116b32ad6e9891509984604fcb1d820a32b32291e57b42d3a1d1aa6d2b35f785"
+    },
+    {
+      "path": "test_extra_capture.py",
+      "source_sha256": "8236d4365e04debdade2a5cd794f35baa70372e901e62a3fcf68621633bea04c"
+    },
+    {
+      "path": "learned_click/experiment-02/combined-linear/model.npz",
+      "source_sha256": "633e0510c1666f22500faeb9f6c9379412800992fd1980ada2ddcd30c2fdb25f"
+    },
+    {
+      "path": "thumb_scroll/experiment-01/model.npz",
+      "source_sha256": "02f7806eaf3546a014d3128629cc17f252aca46c6dca1cc7b7d4638745ada636"
+    },
+    {
+      "path": "double_validation/contact-04/mlp-36/model.npz",
+      "source_sha256": "b6950b3477fcd98eeb9345f6d0987cdd662210a19f2af782ee79ffa49f5fc5d5"
+    },
+    {
+      "path": "double_validation/contact-04/mlp-72/model.npz",
+      "source_sha256": "e0e958f8b49ee9fcb6cd1b0fab7c82852415c914943abd558d4fba5999c32e12"
+    },
+    {
+      "path": "v29_validation/models-02/v.npz",
+      "source_sha256": "c7c3dc93ac7a0d1e045233eaf79135abd825e5bbacdf2906d0caa30436ebaab0"
+    },
+    {
+      "path": "v29_validation/models-02/zoom.npz",
+      "source_sha256": "f06c0e95dabb2a447cc82dfdc06182473fd1813ac6de2bf3881628ec2929b87e"
+    },
+    {
+      "path": "v29_validation/models-02/report.json",
+      "source_sha256": "445121c922f5713c525c7b8f71229c39f00b9f57672ddccb1090b3c8e24ff375"
+    },
+    {
+      "path": "runtime_support/preview.py",
+      "source_sha256": "b13cf2d9b38a1e173aece638f9e8e56e9216b3c6fe0f03ef1d036172c4c7451c"
+    },
+    {
+      "path": "runtime_support/windows_mouse.py",
+      "source_sha256": "9a0494a1950fa2dfffa802118a92f2d2420d8547f2927c1173b0fbf179769f0d"
+    },
+    {
+      "path": "reports/training/learned_click/experiment-02/summary.json",
+      "source_sha256": "102a54df66d7acb7bfc8636a824290945f36e569a73d79edfbbede02a5740234"
+    },
+    {
+      "path": "reports/training/learned_click/experiment-02/combined-linear/history.json",
+      "source_sha256": "e59e34bcbdc375bef8f0158376d1a63fd39a44840631d1751d30ac9a507d17cc"
+    },
+    {
+      "path": "reports/training/thumb_scroll/experiment-01/history.json",
+      "source_sha256": "c2b7e74088e3c517d8fe8d548b7adb0d3465c243256530efbd1d1db11ee3383a"
+    },
+    {
+      "path": "reports/training/thumb_scroll/experiment-01/report.json",
+      "source_sha256": "3e17ca721fca82bf8686e4f06ca36ec865d9904889dbbb658535ec7f04c05d35"
+    },
+    {
+      "path": "reports/training/double_validation/contact-04/report.json",
+      "source_sha256": "b9b47e2301efb0109f3855c87ca0e79d5aee8eddf33c5aa145f5456878dec6ef"
+    },
+    {
+      "path": "reports/training/double_validation/contact-04/protocol.json",
+      "source_sha256": "c57cd6fcfc9c1b666328fd58a2d526e094fec576676eb6a42515aaafaad9c930"
+    },
+    {
+      "path": "reports/training/double_validation/contact-04/mlp-36/history.json",
+      "source_sha256": "90ac5011db88310e3793eb87dd341926f4fca555bc648b59564024de4de7e999"
+    },
+    {
+      "path": "reports/training/double_validation/contact-04/mlp-72/history.json",
+      "source_sha256": "db0ade2baa71714fa5f9ae06641e3343d8284a12c2e3f422da1b054745ac24f5"
+    },
+    {
+      "path": "reports/training/v29_validation/models-02/report.json",
+      "source_sha256": "445121c922f5713c525c7b8f71229c39f00b9f57672ddccb1090b3c8e24ff375"
+    },
+    {
+      "path": "training_archive/learned_click/train.py",
+      "source_sha256": "6d2a2ccc57ffc15e2a6ca294495117c47a08360be9ad6d8fc55d7f154677fc22"
+    },
+    {
+      "path": "training_archive/thumb_scroll/train.py",
+      "source_sha256": "b9d5b93d6da969b2f0e7beeefe07768a8bf0b0b140da57a349f4c959803e8095"
+    },
+    {
+      "path": "training_archive/double_validation/train_contact.py",
+      "source_sha256": "f4293cca8cf09f80dddc345c3c4b9ec76260013a6c2fad2101fb6d5a4fc818d7"
+    },
+    {
+      "path": "training_archive/train_v29.py",
+      "source_sha256": "b11c1270657e3a972ed18b88be1233971643aab3d29cf8d2e1c79f395841329f"
+    }
+  ]
+}
