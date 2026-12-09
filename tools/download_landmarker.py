@@ -5,7 +5,7 @@ import urllib.request
 
 URL='https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task'
 SHA='fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1'
-DEST=Path(__file__).resolve().parents[1]/'runtime_support/assets/hand_landmarker.task'
+DEST=Path(__file__).resolve().parents[1]/'app/runtime_support/assets/hand_landmarker.task'
 
 def main():
     if DEST.exists():

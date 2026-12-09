@@ -7,8 +7,8 @@ __pycache__/
 diagnostics*/
 private_data/
 public_data/
-runtime_support/assets/
-v29_validation/native-control-ui-tests/
+app/runtime_support/assets/
+**/v29_validation/native-control-ui-tests/
 validation/
 *.jpg
 *.jpeg
@@ -17,3 +17,4 @@ validation/
 *.zip
 *.tar.gz
 # Explicitly curated docs can be added later, after privacy review.
+docs/course-report.*

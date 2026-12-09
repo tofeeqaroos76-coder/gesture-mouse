@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "tests": 170,
+  "passed": true,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suite_seconds": 11.706,
+  "prior_suite_tests": 165,
+  "new_launcher_tests": 5,
+  "runtime_files_byte_identical": 37,
+  "six_model_weights_byte_identical": true,
+  "render_check_passed": true,
+  "render_check_opened_camera": false,
+  "camera_opened": false,
+  "native_mouse_input_sent": false,
+  "fresh_dependency_install_tested": false,
+  "live_reorganized_camera_tested": false,
+  "environment": "Existing Windows Python 3.13.2 gesture environment",
+  "course_reports_in_current_tree": false,
+  "git_history_rewritten": false,
+  "notes": "Directory and entrypoint changes only; runtime sources and classifier weights remain byte-identical. Historical package_validation.json and release_sync.json describe the preceding flat release, not this layout."
+}
