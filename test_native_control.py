@@ -40,8 +40,52 @@ class NativeTests(unittest.TestCase):
         self.assertEqual(self.b.calls,[('left',True),('left',False)]*2)
     def test_drag(self):
         self.enable();self.c.consume([dict(kind='down'),dict(kind='down'),
-            dict(kind='move',cursor=(.6,.6)),dict(kind='up',drag=True)])
+            dict(kind='move',cursor=(.52,.52),dragging=True),
+            dict(kind='move',cursor=(.62,.62),dragging=True),dict(kind='up',drag=True)])
         self.assertEqual(self.b.calls,[('left',True),('move',460,340),('left',False)])
+    def test_click_motion_locked_without_delaying_buttons(self):
+        self.enable();self.c.consume([dict(kind='down')])
+        self.assertEqual(self.b.calls,[('left',True)])
+        for x in (.501,.505,.509,.503):
+            self.c.consume([dict(kind='move',cursor=(x,.502),dragging=False)])
+        self.c.consume([dict(kind='up'),dict(kind='click')])
+        self.assertEqual(self.b.calls,[('left',True),('left',False)])
+        self.c.consume([dict(kind='move',cursor=(.503,.502))])
+        self.assertEqual(self.b.xy,(400,300))
+    def test_double_click_stays_at_same_position(self):
+        self.enable()
+        for x in (.505,.509):
+            self.c.consume([dict(kind='down'),dict(kind='move',cursor=(x,.5),dragging=False),dict(kind='up')])
+        self.assertEqual(self.b.calls,[('left',True),('left',False)]*2)
+    def test_drag_unlock_is_latched_and_does_not_catch_up(self):
+        self.enable();self.c.consume([dict(kind='down'),
+            dict(kind='move',cursor=(.51,.5),dragging=False),
+            dict(kind='move',cursor=(.6,.5),dragging=True)])
+        self.assertEqual(self.b.xy,(400,300))
+        self.c.consume([dict(kind='down'),dict(kind='move',cursor=(.61,.5),dragging=True)])
+        self.assertEqual(self.b.xy,(406,300))
+        self.c.consume([dict(kind='move',cursor=(.6,.5),dragging=True)])
+        self.assertEqual(self.b.xy,(400,300))
+        self.c.consume([dict(kind='up'),dict(kind='down'),
+            dict(kind='move',cursor=(.605,.5),dragging=False)])
+        self.assertEqual(self.b.xy,(400,300))
+    def test_locked_loss_releases_and_reenable_has_no_catch_up(self):
+        self.enable();self.c.consume([dict(kind='down'),
+            dict(kind='move',cursor=(.505,.5),dragging=False),dict(kind='cancel')])
+        self.assertEqual(self.b.calls,[('left',True),('left',False)])
+        self.assertFalse(self.c.owned)
+        self.c.pause();self.c.enable((.505,.5))
+        self.c.consume([dict(kind='move',cursor=(.515,.5))])
+        self.assertEqual(self.b.xy,(406,300))
+    def test_subpixel_motion_does_not_leak_through_click(self):
+        self.enable();self.c.consume([dict(kind='move',cursor=(.5005,.5))])
+        self.c.consume([dict(kind='down'),dict(kind='move',cursor=(.501,.5),dragging=False),dict(kind='up')])
+        self.c.consume([dict(kind='move',cursor=(.5015,.5))])
+        self.assertEqual(self.b.xy,(400,300))
+    def test_right_motion_unchanged(self):
+        self.enable();self.c.consume([dict(kind='down',button='right'),
+            dict(kind='move',cursor=(.51,.5),button='right',dragging=False),dict(kind='up',button='right')])
+        self.assertEqual(self.b.calls,[('right',True),('move',406,300),('right',False)])
     def test_right_cancel(self):
         self.enable();self.c.consume([dict(kind='down',button='right'),dict(kind='cancel',button='right')])
         self.assertEqual(self.b.calls,[('right',True),('right',False)]);self.assertFalse(self.c.owned)

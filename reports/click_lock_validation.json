@@ -1,0 +1,62 @@
+{
+  "scope": "historical development event-output replay; fake Windows backend",
+  "no_camera": true,
+  "no_native_input": true,
+  "source_report_sha256": "529a9dadcfcae3e4983e027086d6dbb1b7b4714e63f9ce94fed88ed95fcb2da0",
+  "replays": [
+    {
+      "replay": "A",
+      "frames": 5569,
+      "button_sequence_unchanged": true,
+      "before": {
+        "completed_left_cycles": 30,
+        "short_non_drag_cycles": 23,
+        "short_cycles_with_output_motion": 16,
+        "maximum_short_displacement": 7.615773105863909,
+        "drag_cycles": 4,
+        "released_at_end": true
+      },
+      "after": {
+        "completed_left_cycles": 30,
+        "short_non_drag_cycles": 23,
+        "short_cycles_with_output_motion": 0,
+        "maximum_short_displacement": 0.0,
+        "drag_cycles": 4,
+        "released_at_end": true
+      }
+    },
+    {
+      "replay": "B",
+      "frames": 6029,
+      "button_sequence_unchanged": true,
+      "before": {
+        "completed_left_cycles": 27,
+        "short_non_drag_cycles": 17,
+        "short_cycles_with_output_motion": 3,
+        "maximum_short_displacement": 4.47213595499958,
+        "drag_cycles": 5,
+        "released_at_end": true
+      },
+      "after": {
+        "completed_left_cycles": 27,
+        "short_non_drag_cycles": 17,
+        "short_cycles_with_output_motion": 0,
+        "maximum_short_displacement": 0.0,
+        "drag_cycles": 5,
+        "released_at_end": true
+      }
+    }
+  ],
+  "limits": [
+    "No intention-level ground truth; not an accuracy evaluation.",
+    "No change to motion before down or between clicks.",
+    "The first drag-unlock frame is consumed to prevent catch-up."
+  ],
+  "live_working_feedback": {
+    "date": "2026-12-09",
+    "summary": "操作者在本地真实鼠标试用后反馈体验良好，并授权同步发布。",
+    "nature": "qualitative user report",
+    "labeled_action_counts_available": false,
+    "independent_accuracy_test": false
+  }
+}

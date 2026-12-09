@@ -1,5 +1,5 @@
 {
-  "tests": 159,
+  "tests": 165,
   "passed": true,
   "camera_opened": false,
   "native_input_sent": false,
@@ -11,5 +11,36 @@
   "fresh_pip_install_verified": false,
   "live_release_camera_test": false,
   "official_asset_present_and_verified": true,
-  "note": "A standalone test subset, not all private development replays; UI test logs are excluded from publication."
+  "note": "165-test target includes six added click-lock checks. No camera or real system input during this automated run. Working-version user feedback is separate from packaged camera testing.",
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 11.375488100002258,
+  "date": "2026-12-09",
+  "python_version": "3.13.2",
+  "click_pointer_lock_included": true,
+  "native_output_matches_working_after_path_relocation": true,
+  "runtime_equivalence_files": [
+    "core.py",
+    "geometry.py",
+    "config.json",
+    "contact_candidate.py",
+    "compact_ui.py",
+    "frame_delivery.py",
+    "full_gestures.py",
+    "input_session.py",
+    "learned_contact.py",
+    "pinch_network.py",
+    "pinch_zoom.py",
+    "pointer_gain.py",
+    "short_pinch.py",
+    "v29_engine.py"
+  ],
+  "live_working_version_feedback": {
+    "date": "2026-12-09",
+    "summary": "操作者在本地真实鼠标试用后反馈体验良好，并授权同步发布。",
+    "nature": "qualitative user report",
+    "labeled_action_counts_available": false,
+    "independent_accuracy_test": false
+  }
 }

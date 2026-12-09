@@ -1,0 +1,13 @@
+{
+  "release_date": "2026-12-09",
+  "release_kind": "full repository update, no separate patch required",
+  "model_weights_changed": false,
+  "recognition_thresholds_changed": false,
+  "mouse_output_change": "Lock pointer while left button held before drag; rebase cursor; no delayed double-click waiting.",
+  "live_working_feedback": "User reported a good experience after trying local real-mouse version on 2026-12-09. Qualitative only; no labeled counts.",
+  "packaged_camera_test": false,
+  "fresh_install_test": false,
+  "software_tests": 165,
+  "software_tests_passed": true,
+  "privacy": "No raw personal frames, landmarks, diagnostics or credentials exported."
+}

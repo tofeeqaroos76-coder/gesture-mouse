@@ -32,7 +32,7 @@ class GainTests(unittest.TestCase):
         n.consume([dict(kind='move',cursor=(.532,.5),motion_dt=.033)])
         self.assertEqual(b.xy[0],496)  # 19.2 old pixels * 5 full gain.
         n.consume([dict(kind='down'),dict(kind='move',cursor=(.534,.5),motion_dt=.033,dragging=False),dict(kind='up'),dict(kind='click')])
-        self.assertEqual(b.xy[0],497)
+        self.assertEqual(b.xy[0],496)  # Held click motion is suppressed, not accelerated.
         self.assertEqual([c for c in b.calls if c[0]=='left'],[('left',True),('left',False)])
     def test_comfortable_camera_span_with_engine_smoothing(self):
         from core import Engine,CFG

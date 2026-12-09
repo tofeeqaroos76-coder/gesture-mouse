@@ -53,6 +53,7 @@ class NativeControl:
         self.scroll = self.zoom = 0.
         self.last_cursor = None
         self.fraction = (0., 0.)
+        self.left_drag_unlocked = False
         self.sensitivity = 1.
         self.last_gain = (1.,1.)
         self.last_heartbeat = clock()
@@ -69,6 +70,7 @@ class NativeControl:
                 return False
             self.last_cursor = tuple(cursor)
             self.fraction = (0., 0.)
+            self.left_drag_unlocked = False
             self.scroll = self.zoom = 0.
             self.last_heartbeat = self.clock()
             self.enabled = True
@@ -85,6 +87,7 @@ class NativeControl:
             self.scroll = self.zoom = 0.
             self.last_cursor = None
             self.fraction = (0., 0.)
+            self.left_drag_unlocked = False
             for name in tuple(self.owned):
                 try:
                     self.backend.button(name, False)
@@ -148,6 +151,14 @@ class NativeControl:
                         cursor = tuple(event['cursor'])
                         if len(cursor) != 2 or not all(math.isfinite(v) for v in cursor):
                             raise ValueError('Invalid pointer')
+                        if 'left' in self.owned and not self.left_drag_unlocked:
+                            # The engine already distinguishes click/drag by travel.
+                            # Suppress click jitter, including the unlock frame;
+                            # rebase continuously so no withheld displacement is replayed.
+                            self.left_drag_unlocked = bool(event.get('dragging'))
+                            self.last_cursor = cursor
+                            self.fraction = (0., 0.)
+                            continue
                         if self.last_cursor is not None:
                             x, y = self.backend.position()
                             dx=cursor[0]-self.last_cursor[0];dy=cursor[1]-self.last_cursor[1]
@@ -164,11 +175,17 @@ class NativeControl:
                     elif kind == 'down' and name not in self.owned:
                         if self.owned:
                             raise ValueError('Refusing simultaneous left/right hold')
+                        if name == 'left':
+                            self.left_drag_unlocked = False
+                            self.fraction = (0., 0.)
                         self.owned.add(name)  # Own before SendInput: partial failure needs release.
                         self.backend.button(name, True)
                     elif kind in ('up', 'cancel') and name in self.owned:
                         self.backend.button(name, False)
                         self.owned.remove(name)
+                        if name == 'left':
+                            self.left_drag_unlocked = False
+                            self.fraction = (0., 0.)
                     elif kind == 'scroll' and not self.owned:
                         delta = float(event['delta'])
                         if not math.isfinite(delta):raise ValueError('Invalid scroll delta')
