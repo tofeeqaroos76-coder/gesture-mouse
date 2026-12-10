@@ -20,21 +20,34 @@ py -3.13 -m venv .venv
 
 下载ZIP的用户只需进入解压目录，从 `py -3.13 ...` 开始。安装需要访问PyPI及Google官方模型地址；下载器会校验模型哈希。**不需要激活虚拟环境，不需要PyTorch。**
 
-## 2 · 运行
+## 2 · 日常使用：启动真实鼠标
 
-先预览：只操作程序内的示例，不控制系统鼠标。
+**安装完成后，平时只需双击 `start_control.cmd`。** 不必先运行预览，也不必运行自动测试。
 
-```powershell
-.\.venv\Scripts\python.exe main.py --mode preview
-```
-
-再使用真实鼠标：摄像头就绪 **2秒后自动启用**。请先在空白页面和测试文件上试用；窗口内可以暂停或退出。
+如果使用命令行，在项目目录打开PowerShell，运行下面这一条即可。它与双击启动是同一种用法，二选一：
 
 ```powershell
 .\.venv\Scripts\python.exe main.py --mode control
 ```
 
-也可分别双击 `start_preview.cmd`、`start_control.cmd`。切换摄像头在命令末尾加 `--camera 1`；不要同时运行多个实例。
+摄像头就绪 **2秒后自动控制真实鼠标**。首次使用建议在空白页面和测试文件上试用；窗口内可以暂停或退出。
+
+切换摄像头可在命令末尾加 `--camera 1`。不要同时打开多个程序实例。
+
+<details>
+<summary>可选：只想试手势，不想控制电脑？展开查看预览模式</summary>
+
+双击 `start_preview.cmd`，或在项目目录运行：
+
+```powershell
+.\.venv\Scripts\python.exe main.py --mode preview
+```
+
+预览也会打开摄像头，但只操作程序里的虚拟示例，**不会移动或点击真实鼠标**。
+
+`preview` 与 `control` 是同一个 `main.py` 的两种模式，不是两套程序，也不是必须依次完成的步骤。试完预览，先退出它，再启动真实控制。
+
+</details>
 
 ## 3 · 手势
 
@@ -52,8 +65,9 @@ py -3.13 -m venv .venv
 
 小窗保持置顶但可拖动，旋钮调节指针移动速度。丢手、暂停和正常退出会释放本程序持有的按键；强制结束进程或系统卡死不在此保证内。
 
+## 4 · 开发者说明（日常使用可跳过）
 
-## 4 · 看代码与验证
+下面供阅读、修改代码的人查看。**自动测试是检查代码的，不是用摄像头试手势；使用手势鼠标前不需要执行。**
 
 ```text
 main.py       统一命令行入口
@@ -68,13 +82,17 @@ research/     训练代码与聚合记录，日常运行无需查看
 
 读代码可从 `app/app.py` 开始；点击状态在 `app/core.py`，手势协调在 `app/v29_engine.py`，系统输出与点击防飘在 `app/native_control.py`。
 
-运行测试：
+### 自动测试：一条命令运行全部检查
+
+修改代码后，可在项目目录运行：
 
 ```powershell
 .\.venv\Scripts\python.exe tools\run_tests.py
 ```
 
-或双击 `run_tests.cmd`。测试使用合成输入和假鼠标，部分测试短暂创建透明窗口，不开摄像头。软件回归不等于现场识别准确率。
+也可双击 `run_tests.cmd`，两者执行的是**同一套测试**，任选一种，不用重复运行。
+
+`tests/` 中按点击、拖动、滚动、窗口等功能拆分测试文件，方便定位问题；`tools/run_tests.py` 会统一运行它们，**不用逐个打开或执行**。测试使用合成输入和假鼠标，部分测试短暂创建透明窗口，不开摄像头、不发送真实鼠标操作。软件测试通过不等于现场手势识别准确率。
 
 [模型说明](docs/MODELS.md) · [验证范围](docs/VALIDATION.md) · [更新记录](docs/CHANGELOG.md) · [训练记录](research/training/README.md) · [技术来源](docs/THIRD_PARTY.md)
 
