@@ -42,7 +42,7 @@ py -3.13 -m venv .venv
 
 | 示意 | 功能与操作 |
 |:---:|---|
-| <img src="docs/images/move.svg" width="160" alt="自然张手平移" /> | **移动**：自然未捏合状态移动手，不需要握拳 |
+| <img src="docs/images/move.svg" width="160" alt="自然张手平移" /> | **移动**：自然未捏合状态移动手，建议采用视频示例中的“C”形手势，便于与“点击”动作过渡 |
 | <img src="docs/images/click.svg" width="160" alt="拇指食指捏合后松开" /> | **单击**：拇指、食指捏一下再松开 |
 | <img src="docs/images/double-click.svg" width="160" alt="捏合松开两次" /> | **双击**：快速捏合、松开两次，由Windows按时间与位置判断 |
 | <img src="docs/images/drag.svg" width="160" alt="保持捏合并移动" /> | **拖动／框选**：捏住后移动，松开放下 |
